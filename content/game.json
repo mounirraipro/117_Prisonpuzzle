@@ -1,0 +1,301 @@
+{
+  "name": "Prison Puzzle",
+  "domain": "prisonpuzzle.com",
+  "slug": "prisonpuzzle",
+  "genre": "Puzzle",
+  "iframeUrl": "/game/index.html",
+  "seo": {
+    "title": "Prison Puzzle Online - Free Escape Puzzle Game",
+    "description": "Play Prison Puzzle free in your browser. Help the stickman escape by solving each room, avoiding traps, and choosing the right path. No download needed.",
+    "keywords": [
+      "Prison Puzzle",
+      "prison puzzle online",
+      "escape puzzle game",
+      "stickman escape game",
+      "free browser puzzle",
+      "play no download"
+    ]
+  },
+  "homepage": {
+    "heroHeadline": "Prison Puzzle - Free Escape Game Online",
+    "heroSubtitle": "Plan the route, avoid the traps, and guide the stickman out one level at a time.",
+    "lede": "Prison Puzzle is a free browser escape game about reading each room before you move. You guide a stickman through guarded spaces, traps, and locked paths, using timing and logic to reach the exit safely.",
+    "stats": [
+      {
+        "value": "Room",
+        "label": "Escape Puzzles"
+      },
+      {
+        "value": "Logic",
+        "label": "Planning First"
+      },
+      {
+        "value": "0",
+        "label": "Downloads Needed"
+      },
+      {
+        "value": "100%",
+        "label": "Free Forever"
+      }
+    ],
+    "about": {
+      "kicker": "What is Prison Puzzle?",
+      "headline": "A light escape puzzle built around smart routes and careful timing.",
+      "paragraph1": "Prison Puzzle turns each level into a small escape plan. You study the layout, notice patrols and hazards, then choose the safest sequence of actions. The goal is not speed alone; it is finding the clean route out.",
+      "paragraph2": "The game plays directly in your browser and works well for short sessions. It uses a cartoon stickman style and puzzle-focused action, keeping the experience accessible without graphic content."
+    },
+    "howToPlay": {
+      "headline": "Study the room, choose the path, reach the exit.",
+      "subheading": "A good escape starts with a plan before the first move."
+    },
+    "steps": [
+      {
+        "icon": "folder",
+        "title": "Open the Game",
+        "desc": "Launch Prison Puzzle from the Play page without installing anything."
+      },
+      {
+        "icon": "eye",
+        "title": "Scan the Room",
+        "desc": "Look for traps, guards, locked paths, and safe waiting spots."
+      },
+      {
+        "icon": "refresh",
+        "title": "Choose the Route",
+        "desc": "Move only when the next step is clear. Timing matters as much as direction."
+      },
+      {
+        "icon": "puzzle",
+        "title": "Solve the Sequence",
+        "desc": "Some rooms require actions in order, so think ahead before committing."
+      },
+      {
+        "icon": "check-circle",
+        "title": "Escape and Continue",
+        "desc": "Reach the exit to complete the room and move to the next challenge."
+      }
+    ],
+    "categories": [
+      {
+        "name": "Beginner",
+        "icon": "star",
+        "color": "#10b981",
+        "bg": "#d1fae5",
+        "img": "/level-thumbs/category-1.webp"
+      },
+      {
+        "name": "Intermediate",
+        "icon": "target",
+        "color": "#3b82f6",
+        "bg": "#dbeafe",
+        "img": "/level-thumbs/category-2.webp"
+      },
+      {
+        "name": "Advanced",
+        "icon": "zap",
+        "color": "#f59e0b",
+        "bg": "#fef3c7",
+        "img": "/level-thumbs/category-3.webp"
+      },
+      {
+        "name": "Expert",
+        "icon": "trophy",
+        "color": "#8b5cf6",
+        "bg": "#ede9fe",
+        "img": "/level-thumbs/category-4.webp"
+      },
+      {
+        "name": "Master",
+        "icon": "crown",
+        "color": "#ef4444",
+        "bg": "#fee2e2",
+        "img": "/level-thumbs/category-5.webp"
+      }
+    ],
+    "features": [
+      {
+        "icon": "bolt",
+        "title": "Instant Browser Launch",
+        "desc": "No download, no login, and no app store required."
+      },
+      {
+        "icon": "target",
+        "title": "Escape Logic",
+        "desc": "Each room asks you to plan a safe route around obstacles."
+      },
+      {
+        "icon": "device",
+        "title": "Desktop and Mobile",
+        "desc": "Play with mouse or touch controls on modern browsers."
+      },
+      {
+        "icon": "image",
+        "title": "Cartoon Presentation",
+        "desc": "The stickman style keeps the prison theme light and readable."
+      },
+      {
+        "icon": "shield",
+        "title": "Family-Friendly Puzzle Play",
+        "desc": "No chat, no personal account, and no graphic violence."
+      },
+      {
+        "icon": "music",
+        "title": "Quick Level Flow",
+        "desc": "Short levels make it easy to stop and return later."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is Prison Puzzle?",
+        "a": "Prison Puzzle is a browser escape puzzle where you guide a stickman through rooms and avoid traps to reach the exit."
+      },
+      {
+        "q": "Is Prison Puzzle free?",
+        "a": "Yes. It is free to play online."
+      },
+      {
+        "q": "Does it require a download?",
+        "a": "No. It runs directly in the browser."
+      },
+      {
+        "q": "Can I play on mobile?",
+        "a": "Yes. The game supports mobile browsers and touch controls."
+      },
+      {
+        "q": "Is the game violent?",
+        "a": "The presentation is cartoon-style and focused on puzzle escape routes rather than graphic action."
+      },
+      {
+        "q": "How do I improve?",
+        "a": "Pause before moving, read the room, and solve the safest sequence step by step."
+      }
+    ],
+    "cta": {
+      "headline": "Plan your escape now.",
+      "subtext": "Open Prison Puzzle and solve the first room in your browser."
+    }
+  },
+  "playPage": {
+    "howItWorksSubtitle": "Three steps to your first escape",
+    "steps": [
+      {
+        "title": "Open Prison Puzzle",
+        "desc": "Start the game from the Play page with no setup."
+      },
+      {
+        "title": "Read the Room",
+        "desc": "Identify hazards, exits, and the order of moves before acting."
+      },
+      {
+        "title": "Reach the Exit",
+        "desc": "Move carefully through the safe route and continue to the next room."
+      }
+    ]
+  },
+  "faqPage": {
+    "items": [
+      {
+        "q": "What is Prison Puzzle?",
+        "a": "Prison Puzzle is a browser escape puzzle where you guide a stickman through rooms and avoid traps to reach the exit."
+      },
+      {
+        "q": "Is Prison Puzzle free?",
+        "a": "Yes. It is free to play online."
+      },
+      {
+        "q": "Does it require a download?",
+        "a": "No. It runs directly in the browser."
+      },
+      {
+        "q": "Can I play on mobile?",
+        "a": "Yes. The game supports mobile browsers and touch controls."
+      },
+      {
+        "q": "Is the game violent?",
+        "a": "The presentation is cartoon-style and focused on puzzle escape routes rather than graphic action."
+      },
+      {
+        "q": "How do I improve?",
+        "a": "Pause before moving, read the room, and solve the safest sequence step by step."
+      }
+    ]
+  },
+  "howToPlayPage": {
+    "intro": "Prison Puzzle is an escape puzzle where careful route planning matters more than rushing.",
+    "steps": [
+      {
+        "title": "Open Prison Puzzle",
+        "desc": "Start the game from the Play page with no setup."
+      },
+      {
+        "title": "Read the Room",
+        "desc": "Identify hazards, exits, and the order of moves before acting."
+      },
+      {
+        "title": "Reach the Exit",
+        "desc": "Move carefully through the safe route and continue to the next room."
+      }
+    ],
+    "mechanic": {
+      "title": "Core Mechanic",
+      "desc": "Guide the character through each room while avoiding hazards and choosing the correct sequence."
+    },
+    "difficultyProgression": "Early rooms teach basic movement. Later rooms add tighter paths and more timing decisions.",
+    "tips": [
+      {
+        "title": "Look before moving",
+        "desc": "Most mistakes happen when you rush into an unseen hazard."
+      },
+      {
+        "title": "Use safe pauses",
+        "desc": "Waiting in a safe spot can make timing easier."
+      },
+      {
+        "title": "Solve in order",
+        "desc": "Some obstacles only become safe after another action."
+      },
+      {
+        "title": "Retry without stress",
+        "desc": "A failed room gives useful information for the next attempt."
+      },
+      {
+        "title": "Keep routes simple",
+        "desc": "The cleanest path is usually safer than a risky shortcut."
+      }
+    ]
+  },
+  "blog": {
+    "headline": "Guides & Strategy",
+    "subheading": "Practical tips for playing Prison Puzzle with more confidence.",
+    "introParagraph": "Read simple, useful guides about Prison Puzzle, from first moves to better planning habits.",
+    "posts": [
+      {
+        "slug": "getting-started",
+        "title": "Getting Started with Prison Puzzle",
+        "excerpt": "Learn the basic goal, controls, and first strategies for Prison Puzzle.",
+        "category": "Guide",
+        "readTime": "4 min read",
+        "date": "2026-01-01",
+        "icon": "map",
+        "sections": [
+          {
+            "heading": "What Is Prison Puzzle?",
+            "paragraphs": [
+              "Prison Puzzle is a free browser escape game about reading each room before you move. You guide a stickman through guarded spaces, traps, and locked paths, using timing and logic to reach the exit safely.",
+              "Prison Puzzle is easy to open and quick to understand, but better results come from reading each level before acting."
+            ]
+          },
+          {
+            "heading": "First Tips",
+            "paragraphs": [
+              "Start slowly, watch how the board reacts, and use early rounds to learn the rhythm of the game.",
+              "Short focused sessions are often the best way to improve without turning the game into work."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "embedUrl": "https://html5.gamemonetize.co/e4q4cgtdrj5f13rjk3za67skejm56cno/",
+  "embedSource": "GameMonetize - Prison Escape: Stickman Story"
+}
